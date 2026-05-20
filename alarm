@@ -45,7 +45,7 @@ while True:
             kit.playonyt("morning motivation")
         else:
             print("Fine!have a nice day")
-        break
+        
     if a.lower()=="yes":
      if current_hour == bed_hour and current_minute == bed_minute:
        mes=random.choice(bed_quotes)
